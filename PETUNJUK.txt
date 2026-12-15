@@ -1,0 +1,1 @@
+Salin lib, assets, dan pubspec.yaml ke proyek Flutter. Cadangkan perubahan anggota kelompok terlebih dahulu. Jalankan flutter pub get, lalu F5. Foto berasal dari pilihan pengguna; sumber dan lisensi belum diverifikasi. HLP tampak berupa render rancangan. Halaman detail tetap berupa foto dan ruang untuk anggota kelompok.
